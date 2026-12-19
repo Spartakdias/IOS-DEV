@@ -10,25 +10,15 @@ import UIKit
 class ViewController: UIViewController {
 
     @IBOutlet private weak var tableView: UITableView!
-
     private var allBreeds: [Breed] = []
     private var breeds: [Breed] = []
-
     private var searchText = ""
     private var selectedGroup: String?
-
     private var stateController: PawHubStateViewController?
     private var isLoading = false
-
     override func viewDidLoad() {
         super.viewDidLoad()
-
-        tableView.dataSource = self
-        tableView.delegate = self
-        tableView.backgroundColor = .clear
-
         navigationItem.backButtonDisplayMode = .minimal
-
         loadBreeds()
     }
 

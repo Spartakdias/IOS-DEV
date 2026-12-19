@@ -39,18 +39,6 @@ class FilterViewController: UIViewController {
         alpha: 1
     )
 
-    override func viewDidLoad() {
-        super.viewDidLoad()
-
-        tableView.dataSource = self
-        tableView.delegate = self
-
-        tableView.backgroundColor = .clear
-        tableView.separatorStyle = .none
-        tableView.rowHeight = 60
-        tableView.estimatedRowHeight = 0
-        tableView.showsVerticalScrollIndicator = false
-    }
 
     @IBAction private func cancelTapped(_ sender: UIButton) {
         dismiss(animated: true)
@@ -94,9 +82,6 @@ extension FilterViewController: UITableViewDataSource,
         let isSelected = indexPath.row == 0
             ? selectedGroup == nil
             : selectedGroup == group
-
-        cell.selectionStyle = .none
-        cell.backgroundColor = .clear
 
         var content = UIListContentConfiguration.cell()
 

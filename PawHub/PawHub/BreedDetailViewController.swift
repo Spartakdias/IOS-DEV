@@ -29,7 +29,6 @@ class BreedDetailViewController: UIViewController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
-
         setupAppearance()
         configure()
         updateFavoriteButtons()
@@ -47,23 +46,9 @@ class BreedDetailViewController: UIViewController {
     }
 
     private func setupAppearance() {
-
-        photoImageView.layer.cornerRadius = 20
-        photoImageView.clipsToBounds = true
-
-        weightLabel.superview?.layer.cornerRadius = 12
-        heightLabel.superview?.layer.cornerRadius = 12
-        lifeSpanLabel.superview?.layer.cornerRadius = 12
-
         originalSaveConfiguration = saveButton.configuration
-        saveButton.layer.cornerRadius = 14
-        saveButton.clipsToBounds = true
-
-        nameLabel.numberOfLines = 0
-        temperamentLabel.numberOfLines = 0
-        aboutLabel.numberOfLines = 0
     }
-
+    
     private func configure() {
 
         guard let breed = breed else { return }
