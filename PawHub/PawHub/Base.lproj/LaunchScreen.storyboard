@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="EHf-IW-A2E">
+            <objects>
+                <viewController id="01J-lp-oVM" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Ze5-6b-2t3">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="e96-9d-127">
+                                <rect key="frame" x="20" y="338.5" width="353" height="175"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="LaunchPawIcon" translatesAutoresizingMaskIntoConstraints="NO" id="57b-dc-09a">
+    <rect key="frame" x="136.5" y="0" width="80" height="80"/>
+    <constraints>
+        <constraint firstAttribute="width" constant="80" id="775-98-674"/>
+        <constraint firstAttribute="height" constant="80" id="e08-b2-081"/>
+    </constraints>
+</imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="PawHub" textAlignment="center" numberOfLines="0" lineBreakMode="wordWrap" translatesAutoresizingMaskIntoConstraints="NO" id="d89-77-117">
+    <rect key="frame" x="0" y="92" width="353" height="51"/>
+    <fontDescription key="fontDescription" type="boldSystem" pointSize="42"/>
+    <color key="textColor" red="0.7254901961" green="0.3019607843" blue="0.1411764706" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+    <nil key="highlightedColor"/>
+</label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="Find your perfect dog." textAlignment="center" numberOfLines="0" lineBreakMode="wordWrap" translatesAutoresizingMaskIntoConstraints="NO" id="068-f6-2c5">
+    <rect key="frame" x="0" y="156" width="353" height="19"/>
+    <fontDescription key="fontDescription" type="system" pointSize="16"/>
+    <color key="textColor" red="0.4431372549" green="0.4196078431" blue="0.3882352941" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+    <nil key="highlightedColor"/>
+</label>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="d89-77-117" firstAttribute="width" relation="lessThanOrEqual" secondItem="e96-9d-127" secondAttribute="width" id="1e1-39-507"/>
+                                    <constraint firstItem="068-f6-2c5" firstAttribute="width" relation="lessThanOrEqual" secondItem="e96-9d-127" secondAttribute="width" id="4d8-fe-286"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" red="1" green="0.9725490196" blue="0.9372549020" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <constraints>
+                            <constraint firstItem="e96-9d-127" firstAttribute="leading" secondItem="Ze5-6b-2t3" secondAttribute="leading" constant="20" id="8bd-3f-0ce"/>
+                            <constraint firstItem="Ze5-6b-2t3" firstAttribute="trailing" secondItem="e96-9d-127" secondAttribute="trailing" constant="20" id="3c8-63-51b"/>
+                            <constraint firstItem="e96-9d-127" firstAttribute="centerY" secondItem="Ze5-6b-2t3" secondAttribute="centerY" id="bc2-4e-d18"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="iYj-Kq-Ea1" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="53" y="375"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="LaunchPawIcon" width="80" height="80"/>
+    </resources>
+</document>
